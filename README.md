@@ -19,7 +19,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John's Profile</title>
+    <title>Virtue's Profile</title>
 </head>
 <body>
     <h1>John Smith</h1>
@@ -84,7 +84,7 @@ Add to your profile:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>John's Styled Profile</title>
+    <title>Virtue's Styled Profile</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -304,7 +304,7 @@ Add these improvements:
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sarah's Portfolio</title>
+    <title>Fred's Portfolio</title>
     <style>
         * {
             margin: 0;
